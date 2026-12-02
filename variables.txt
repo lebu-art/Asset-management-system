@@ -21,9 +21,6 @@ AssetLocation as string //stores the asset location//
 AssetStatus as string // stores the current asset status//
 
 
-   
-
-
      STAFF VARIABLES
 StaffId as String //staff ID's may contain both letters and numbers//
 StaffName as String //stores staff member's name//
@@ -50,3 +47,31 @@ CurrentValue as Decimal //stores the current asset value//
     SYSTEM VARIABLES
 MenuChoice as Integer //stores a whole-number menu selection//
 SearchCode as String //Allows searching with an asset or staff code//
+
+
+   RETURN AND CONDITION VARIABLLES
+ReturnDate as Date //stores the date assigned asset is returned//
+AssignmentCondition as String // records asset condition at check out on return like good, fair, damage //
+AssignmentStatus as string //tracks assignment state like active, Returned ,transferred//
+
+
+    DISPOSAL VARIABLES
+DisposalId as String //uniquely identifies disposal record can be either numbers or letters//
+DisposalDate as Date //Stores the date the asset was disposed of//
+DisposalMethod as String //stores how the asset was disposed e.g sale ,scrap, donation//
+DisposalValue as Decimal // stores the money that was recovered from disposal//
+DisposalReason as String //stores the reason why the asset was disposed//
+IsDisposed as Boolean //shows whether an asset is permanently disposed from active use//
+
+
+   EVENT,VALIDATION AND FEEDBACK VARIABLES
+SelectAssetId as String //stores  the currently selected in a list//
+SelectedStaffId as String //stores the currently selected staff member in an assignment//
+StatusMessage as String //displays confirmation or error messages after an action runs//
+HasValidationError as Boolean //indicates whether input or business-rule validation failed before saving//
+FilterCategory as String //stores the active category filter when browsing or exporting assets//
+   
+
+
+
+
