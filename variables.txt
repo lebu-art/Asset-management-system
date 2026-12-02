@@ -1,0 +1,52 @@
+﻿ASSET MANAGEMENT SYSTEM VARIABLES
+
+    LOGIN VARIABLES
+UserId as String// user ID may contain letters and numbers//
+Username as String //stores the username as text//
+PasswordInput as string //Temporarily stores the password entered//
+UserRole as String //stores the user role as a text//
+IsloggedIn as Boolean// indicates whether a user is logged in//
+
+
+   ASSET VARIABLES
+AssetId as String //asset codes may contain letters and numbers//
+AssetName as string //stores the asset name as text//
+Category as String //stores the asset category//
+SerialNumber as String //Serial numbers may contain both numbers and letters//
+PurchaseCost as Decimal //stores money accurately//
+SalvageValue  as Decimal //stores the estimated residual money value//
+UsefulLifeYears as Integer //stores the number of years//
+PurchaseDate as Date //stores the asset purchase date//
+AssetLocation as string //stores the asset location//
+AssetStatus as string // stores the current asset status//
+
+
+   
+
+
+     STAFF VARIABLES
+StaffId as String //staff ID's may contain both letters and numbers//
+StaffName as String //stores staff member's name//
+Department as String // stores the Department name// 
+PhoneNumber  as String // Phone numbers may contain '+' sign//
+EmailAddress as String //Stores the email address//
+
+
+  
+ ASSIGNMENT VARIABLES
+AssignmentId as String //assignment codes may contain numbers and  letters//
+AssignedAssetId as string //identifies the assigned asset//
+AssignedStaffId as string//identifies the staff member//
+AssignmentDate as Date //stores the date of the assignment//
+IsAssigned as Boolean //indicates whether the asset is assigned//
+
+
+    FINANCIAL VARIABLES
+AnnualDepreciation as Decimal //stores the annual depreciation amount//
+CurrentValue as Decimal //stores the current asset value//
+
+   
+
+    SYSTEM VARIABLES
+MenuChoice as Integer //stores a whole-number menu selection//
+SearchCode as String //Allows searching with an asset or staff code//
